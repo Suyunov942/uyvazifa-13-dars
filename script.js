@@ -324,20 +324,8 @@
 
 // //3
 // let matn = prompt("Matn kiriting:")
-// let sozlar = matn.split(" ")
-// let yangi = ""
-// let son = 0
-// while (son < sozlar.length) {
-//     let soz = sozlar[son]
-//     if (soz.length > 0) {
-//         yangi = yangi + soz[0].toUpperCase() + soz.slice(1)
-//     }
-//     if (son < sozlar.length - 1) {
-//         yangi = yangi + " "
-//     }
-//     son++
-// }
-// console.log(yangi)
+
+
 
 
 // //4
