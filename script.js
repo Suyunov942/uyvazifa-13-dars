@@ -353,24 +353,8 @@
 // //5
 // let matn = prompt("Matn kiriting:")
 // let raqamlar = []
-// let raqam = ""
-// let son = 0
-// while (son < matn.length) {
-//     let belgi = matn[son]
-//     if (belgi >= "0" && belgi <= "9") {
-//         raqam = raqam + belgi
-//     } else {
-//         if (raqam != "") {
-//             raqamlar.push(Number(raqam))
-//             raqam = ""
-//         }
-//     }
-//     son++
-// }
-// if (raqam != "") {
-//     raqamlar.push(Number(raqam))
-// }
-// console.log(raqamlar)
+//
+// 
 
 
 // //6
